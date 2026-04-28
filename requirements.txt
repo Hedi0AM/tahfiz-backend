@@ -1,0 +1,14 @@
+fastapi
+sqlalchemy
+pydantic
+uvicorn
+pymysql
+bcrypt==4.0.1
+cryptography
+python-jose[cryptography]
+passlib[bcrypt]
+google-generativeai
+PyJWT
+email-validator
+python-multipart
+httpx
